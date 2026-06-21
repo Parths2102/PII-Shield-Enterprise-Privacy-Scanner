@@ -1,0 +1,427 @@
+[
+    {
+        "timestamp": "2026-06-18 12:18:27.213626",
+        "input_type": "api",
+        "regex_results": {
+            "Aadhaar Number": [
+                "XXXX XXXX 2345"
+            ],
+            "Mobile Number": [
+                "XXXXXX3210"
+            ],
+            "Email Address": [
+                "am****@gmail.com"
+            ],
+            "Bank Account Number": [
+                "XXXXXX3210"
+            ],
+            "Order ID": [
+                "ORD****566"
+            ],
+            "IP Address": [
+                "192.168.1.XXX"
+            ]
+        },
+        "ner_results": {
+            "Person Name": [
+                "Amit Verma"
+            ],
+            "Location": [],
+            "Organization": [],
+            "Address": []
+        },
+        "regex_count": 6,
+        "ner_count": 1,
+        "risk_score": 100,
+        "risk_reason": [
+            "Aadhaar Number detected: XXXX XXXX 2345",
+            "Mobile Number detected: XXXXXX3210",
+            "Email Address detected: am****@gmail.com",
+            "Bank Account Number detected: XXXXXX3210",
+            "Order ID detected: ORD****566",
+            "IP Address detected: 192.168.1.XXX",
+            "Person Name detected: Amit Verma"
+        ]
+    },
+    {
+        "timestamp": "2026-06-18 12:19:09.624524",
+        "input_type": "chat",
+        "regex_results": {
+            "Aadhaar Number": [
+                "XXXX XXXX 1111"
+            ],
+            "Email Address": [
+                "ra****@gmail.com"
+            ],
+            "Order ID": [
+                "ORD****899"
+            ],
+            "IP Address": [
+                "103.21.45.XXX"
+            ]
+        },
+        "ner_results": {
+            "Person Name": [],
+            "Location": [
+                "India",
+                "Mumbai"
+            ],
+            "Organization": [],
+            "Address": []
+        },
+        "regex_count": 4,
+        "ner_count": 2,
+        "risk_score": 65,
+        "risk_reason": [
+            "Aadhaar Number detected: XXXX XXXX 1111",
+            "Email Address detected: ra****@gmail.com",
+            "Order ID detected: ORD****899",
+            "IP Address detected: 103.21.45.XXX",
+            "Location detected: India",
+            "Location detected: Mumbai"
+        ]
+    },
+    {
+        "timestamp": "2026-06-18 12:25:45.169064",
+        "input_type": "general",
+        "regex_results": {
+            "Mobile Number": [
+                "XXXXXX6655"
+            ],
+            "Email Address": [
+                "sn****@company.com"
+            ],
+            "Bank Account Number": [
+                "XXXXXX6655"
+            ],
+            "Employee ID": [
+                "EMP****"
+            ]
+        },
+        "ner_results": {
+            "Person Name": [
+                "Sneha Patil"
+            ],
+            "Location": [
+                "Pune"
+            ],
+            "Organization": [
+                "University of Mumbai"
+            ],
+            "Address": []
+        },
+        "regex_count": 4,
+        "ner_count": 3,
+        "risk_score": 100,
+        "risk_reason": [
+            "Mobile Number detected: XXXXXX6655",
+            "Email Address detected: sn****@company.com",
+            "Bank Account Number detected: XXXXXX6655",
+            "Employee ID detected: EMP****",
+            "Person Name detected: Sneha Patil",
+            "Location detected: Pune",
+            "Organization detected: University of Mumbai"
+        ]
+    },
+    {
+        "timestamp": "2026-06-18 12:26:15.696039",
+        "input_type": "email",
+        "regex_results": {
+            "PAN Card": [
+                "QWERT****Z"
+            ],
+            "Mobile Number": [
+                "XXXXXX3210"
+            ],
+            "Email Address": [
+                "pr****@gmail.com"
+            ],
+            "Bank Account Number": [
+                "XXXXXX3210"
+            ],
+            "Order ID": [
+                "ORD****988"
+            ]
+        },
+        "ner_results": {
+            "Person Name": [
+                "Priya Mehta"
+            ],
+            "Location": [],
+            "Organization": [
+                "PAN"
+            ],
+            "Address": []
+        },
+        "regex_count": 5,
+        "ner_count": 2,
+        "risk_score": 100,
+        "risk_reason": [
+            "PAN Card detected: QWERT****Z",
+            "Mobile Number detected: XXXXXX3210",
+            "Email Address detected: pr****@gmail.com",
+            "Bank Account Number detected: XXXXXX3210",
+            "Order ID detected: ORD****988",
+            "Person Name detected: Priya Mehta",
+            "Organization detected: PAN"
+        ]
+    },
+    {
+        "timestamp": "2026-06-18 12:26:19.771298",
+        "input_type": "email",
+        "regex_results": {
+            "PAN Card": [
+                "QWERT****Z"
+            ],
+            "Mobile Number": [
+                "XXXXXX3210"
+            ],
+            "Email Address": [
+                "pr****@gmail.com"
+            ],
+            "Bank Account Number": [
+                "XXXXXX3210"
+            ],
+            "Order ID": [
+                "ORD****988"
+            ]
+        },
+        "ner_results": {
+            "Person Name": [
+                "Priya Mehta"
+            ],
+            "Location": [],
+            "Organization": [
+                "PAN"
+            ],
+            "Address": []
+        },
+        "regex_count": 5,
+        "ner_count": 2,
+        "risk_score": 100,
+        "risk_reason": [
+            "PAN Card detected: QWERT****Z",
+            "Mobile Number detected: XXXXXX3210",
+            "Email Address detected: pr****@gmail.com",
+            "Bank Account Number detected: XXXXXX3210",
+            "Order ID detected: ORD****988",
+            "Person Name detected: Priya Mehta",
+            "Organization detected: PAN"
+        ]
+    },
+    {
+        "timestamp": "2026-06-18 12:26:26.637644",
+        "input_type": "email",
+        "regex_results": {
+            "PAN Card": [
+                "QWERT****Z"
+            ],
+            "Mobile Number": [
+                "XXXXXX3210"
+            ],
+            "Email Address": [
+                "pr****@gmail.com"
+            ],
+            "Bank Account Number": [
+                "XXXXXX3210"
+            ],
+            "Order ID": [
+                "ORD****988"
+            ]
+        },
+        "ner_results": {
+            "Person Name": [
+                "Priya Mehta"
+            ],
+            "Location": [],
+            "Organization": [
+                "PAN"
+            ],
+            "Address": []
+        },
+        "regex_count": 5,
+        "ner_count": 2,
+        "risk_score": 100,
+        "risk_reason": [
+            "PAN Card detected: QWERT****Z",
+            "Mobile Number detected: XXXXXX3210",
+            "Email Address detected: pr****@gmail.com",
+            "Bank Account Number detected: XXXXXX3210",
+            "Order ID detected: ORD****988",
+            "Person Name detected: Priya Mehta",
+            "Organization detected: PAN"
+        ]
+    },
+    {
+        "timestamp": "2026-06-18 12:26:27.439385",
+        "input_type": "email",
+        "regex_results": {
+            "PAN Card": [
+                "QWERT****Z"
+            ],
+            "Mobile Number": [
+                "XXXXXX3210"
+            ],
+            "Email Address": [
+                "pr****@gmail.com"
+            ],
+            "Bank Account Number": [
+                "XXXXXX3210"
+            ],
+            "Order ID": [
+                "ORD****988"
+            ]
+        },
+        "ner_results": {
+            "Person Name": [
+                "Priya Mehta"
+            ],
+            "Location": [],
+            "Organization": [
+                "PAN"
+            ],
+            "Address": []
+        },
+        "regex_count": 5,
+        "ner_count": 2,
+        "risk_score": 100,
+        "risk_reason": [
+            "PAN Card detected: QWERT****Z",
+            "Mobile Number detected: XXXXXX3210",
+            "Email Address detected: pr****@gmail.com",
+            "Bank Account Number detected: XXXXXX3210",
+            "Order ID detected: ORD****988",
+            "Person Name detected: Priya Mehta",
+            "Organization detected: PAN"
+        ]
+    },
+    {
+        "timestamp": "2026-06-18 12:26:28.190201",
+        "input_type": "email",
+        "regex_results": {
+            "PAN Card": [
+                "QWERT****Z"
+            ],
+            "Mobile Number": [
+                "XXXXXX3210"
+            ],
+            "Email Address": [
+                "pr****@gmail.com"
+            ],
+            "Bank Account Number": [
+                "XXXXXX3210"
+            ],
+            "Order ID": [
+                "ORD****988"
+            ]
+        },
+        "ner_results": {
+            "Person Name": [
+                "Priya Mehta"
+            ],
+            "Location": [],
+            "Organization": [
+                "PAN"
+            ],
+            "Address": []
+        },
+        "regex_count": 5,
+        "ner_count": 2,
+        "risk_score": 100,
+        "risk_reason": [
+            "PAN Card detected: QWERT****Z",
+            "Mobile Number detected: XXXXXX3210",
+            "Email Address detected: pr****@gmail.com",
+            "Bank Account Number detected: XXXXXX3210",
+            "Order ID detected: ORD****988",
+            "Person Name detected: Priya Mehta",
+            "Organization detected: PAN"
+        ]
+    },
+    {
+        "timestamp": "2026-06-18 12:26:32.125528",
+        "input_type": "email",
+        "regex_results": {
+            "PAN Card": [
+                "QWERT****Z"
+            ],
+            "Mobile Number": [
+                "XXXXXX3210"
+            ],
+            "Email Address": [
+                "pr****@gmail.com"
+            ],
+            "Bank Account Number": [
+                "XXXXXX3210"
+            ],
+            "Order ID": [
+                "ORD****988"
+            ]
+        },
+        "ner_results": {
+            "Person Name": [
+                "Priya Mehta"
+            ],
+            "Location": [],
+            "Organization": [
+                "PAN"
+            ],
+            "Address": []
+        },
+        "regex_count": 5,
+        "ner_count": 2,
+        "risk_score": 100,
+        "risk_reason": [
+            "PAN Card detected: QWERT****Z",
+            "Mobile Number detected: XXXXXX3210",
+            "Email Address detected: pr****@gmail.com",
+            "Bank Account Number detected: XXXXXX3210",
+            "Order ID detected: ORD****988",
+            "Person Name detected: Priya Mehta",
+            "Organization detected: PAN"
+        ]
+    },
+    {
+        "timestamp": "2026-06-18 12:26:47.242181",
+        "input_type": "email",
+        "regex_results": {
+            "PAN Card": [
+                "QWERT****Z"
+            ],
+            "Mobile Number": [
+                "XXXXXX3210"
+            ],
+            "Email Address": [
+                "pr****@gmail.com"
+            ],
+            "Bank Account Number": [
+                "XXXXXX3210"
+            ],
+            "Order ID": [
+                "ORD****988"
+            ]
+        },
+        "ner_results": {
+            "Person Name": [
+                "Priya Mehta"
+            ],
+            "Location": [],
+            "Organization": [
+                "PAN"
+            ],
+            "Address": []
+        },
+        "regex_count": 5,
+        "ner_count": 2,
+        "risk_score": 100,
+        "risk_reason": [
+            "PAN Card detected: QWERT****Z",
+            "Mobile Number detected: XXXXXX3210",
+            "Email Address detected: pr****@gmail.com",
+            "Bank Account Number detected: XXXXXX3210",
+            "Order ID detected: ORD****988",
+            "Person Name detected: Priya Mehta",
+            "Organization detected: PAN"
+        ]
+    }
+]
