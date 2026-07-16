@@ -1,6 +1,10 @@
-streamlit
-fastapi
-uvicorn
-spacy
-pydantic
-pandas
+streamlit==1.46.1
+fastapi==0.115.0
+uvicorn==0.30.6
+pydantic==2.9.2
+spacy==3.8.2
+pandas==2.2.3
+numpy==2.1.2
+python-docx==1.1.2
+PyPDF2==3.0.1
+openpyxl==3.1.5
